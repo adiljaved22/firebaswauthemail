@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468198115192",
+    "project_id": "emailauth-801e2",
+    "storage_bucket": "emailauth-801e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468198115192:android:6de356a9a93d230d022a8d",
+        "android_client_info": {
+          "package_name": "com.example.firebaseauthemail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVuqY_lbtgGPEQHOab6OrO1kMXSbnRPlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
